@@ -1,0 +1,143 @@
+.header{
+  width:100%;
+  height:50px;
+  background-color: #ffffff;
+
+  display:flex;
+  justify-content: space-between;
+  margin-bottom: 30px;
+}
+.home:hover, .user:hover, .menu:hover{
+  cursor:pointer;
+  transform: scale(1.2);
+  transition:0.3s;
+  
+}
+.logo{
+  width:150px;
+  height:80px;
+  margin-right:auto;
+  margin-bottom: 30px;
+ 
+}
+.headerlogo{
+  width:50px;
+  height:50px;
+  display:flex;
+  justify-content: end;
+  gap: 25px;
+ 
+} 
+
+.welcomepage{
+  
+    font-family:"poppins", sans-serif;
+   width:100%;
+  height:500px;
+    background:linear-gradient(to bottom,#ffafcc,#ffffff);
+    border-top: 2px solid black;
+    text-align: center;
+    padding-top: 250px;
+}
+.search{
+    width:300px;
+    height:40px;
+    border-radius: 5px;
+    font-size: 20px;
+    text-align: center;
+}
+.button{
+    width:100px;
+    height:40px;
+    border-radius: 5px;
+    font-size: 20px;
+    margin-top: 10px;
+    transition:0.3s;
+}
+.button:hover{
+    background-color: #ffafcc;
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.cart{
+    width:100%;
+    height:200px;
+    display:flex;
+    justify-content: space-around;
+    margin-top:70px;
+    border: 1px solid white;
+    padding-top: 9px;
+}
+.shirt1{
+  height:200px;
+}
+.shirt2{
+  height:200px;
+}
+.shirt3{
+  height:200px;
+}
+.shirt1:hover,.shirt2:hover,.shirt3:hover{
+  
+    transform: scale(1.3);
+    cursor: pointer;
+    transition:0.5s;
+    
+}
+.body {
+   
+background:linear-gradient(to bottom,#ffffff,#eef4ff);
+  width: 100%;
+  height: 100vh;
+  display:flex;
+  justify-content: space-around;
+  align-items: end;
+  font-family:"poppins", sans-serif;
+}
+.line{
+    display:flex;
+    gap:5px;
+    align-items: center;
+}
+.image1{
+    width:500px;
+    height:100vh;
+    margin-left:150px;
+}
+.image2{
+ width: 79px;
+ height: 56px;
+}
+
+.select{
+    width:40px;
+    height:50px;
+ 
+   display:flex;
+   justify-content: center;
+
+}
+
+.add{
+    width:200px;
+    height:40px;
+    border-radius: 5px;
+    font-size: 20px;
+    margin-bottom: 11px;
+    transition:0.3s;
+    
+}
+.add:hover{
+    background-color:#eef4ff;
+    cursor:pointer;
+    transform: scale(1.1);
+}
+.footer{
+  border-top: 1px solid black;
+ padding-top: 25px;
+  width:100%;
+  height:147px;
+  background-color:#eef4ff;
+  display:flex;
+  justify-content: space-between;
+}
